@@ -1,7 +1,8 @@
 ## Presentation
 The Actions Plugin uses the power of Java & Kotlin's lambdas to execute any piece of code whenever and wherever you want.
 
-It's very handy to live edit your UI, to test your network requests, to change configuration variables, … Well, there are so many useful scenarios that we can't list them all.
+It's very handy to live edit your UI, to test your network requests, to change configuration variables, …   
+Well, there are so many useful scenarios that we can't list them all.
 
 We think that a demonstration is probably the best way to understand the power of this plugin, so please watch the video in the section below.
 
@@ -45,8 +46,8 @@ This action allows you to pass a number(float, int or long) to your lambda. The 
     fastActionString(name: String, callback: (String?) -> Unit, defaultValue: (() -> String?)? = null)
     fastActionString(name: String, callback: (String?) -> Unit, defaultValue: String?)
 
-## Single Choice action
-This action allows you to pass a value to your lambda. The UI will allow you to chosse a value (via a Spinner) value before calling the lambda with the selected value.
+## Single choice action
+This action allows you to pass a value to your lambda. The UI will allow you to choose a value (via a Spinner) value before calling the lambda with the selected value.
 
     <T:Any> fastActionSingleChoice(name: String, choices: (() -> ArrayMap<T, String>), callback: (T?) -> Unit, defaultValue: (()->T?)? = null)
     <T:Any> fastActionSingleChoice(name: String, choices: ArrayMap<T, String>, callback: (T?) -> Unit, defaultValue: T? = null)
@@ -60,7 +61,7 @@ For example:
     map.put(399, "Select value 399")
     map.put(477, "Select value 477")
 
-## Multi choice action
+## Multichoice action
 Same as Single Choice action, except that you will be able to select more than one value at a time.
 
     <T:Any> fastActionMultiChoice(name: String, choices: (() -> ArrayMap<T, String>), callback: (List<T>?) -> Unit, defaultValue: (()->List<T>?)? = null) 
@@ -72,7 +73,7 @@ This action allows you to make a mix of the previous one, and send several diffe
     <T:Any> fastActionMulti(name: String, actions: List<MultiAction.ActionItem>, callback: (List<Any?>?) -> Unit)
     <T:Any> fastActionMulti(name: String, actions: (() -> List<MultiAction.ActionItem>?)? = null, callback: (List<Any?>?) -> Unit)
 
-Example
+Example  
     val actions = arrayListOf<MultiAction.ActionItem>()
     actions.add(MultiAction.ActionItem("Translation X", IntAction()))
     actions.add(MultiAction.ActionItem("Translation Y", FloatAction()))
