@@ -116,9 +116,9 @@ You can also extend any of the base actions classes
 * StringAction
 
 A few custom actions classes are already included in the Actions Plugin
-    class AlphaAction(defaultValue:(() -> Float?)? = null) : FloatAction(defaultValue, 0f, 1f, 2)  
-    {  
-        constructor(defaultValue: Float?) : this({ defaultValue })  
+    class AlphaAction(defaultValue:(() -> Float?)? = null) : FloatAction(defaultValue, 0f, 1f, 2)
+    {
+        constructor(defaultValue: Float?) : this({ defaultValue })
     }
 
     class AngleAction(defaultValue:(() -> Float?)? = null) : FloatAction(defaultValue, 0f, 359.99f, 2)  
