@@ -140,10 +140,12 @@ If you want to disable this feature afterward, just call the same method with `f
 ## Filtering the stack trace
 The Logger Plugin offers you the possibility to see the stack trace for each log call. If for some reason, you'd like to hide some method calls in the stacktrace, you can do so with two methods:  
 
-    // Any method call from any of the (fully qualified) class names in parameter won't be shown in the stack trace
+    // Any method call from any of the (fully qualified) class names 
+    // in parameter won't be shown in the stack trace
     LoggerPlugin.excludeClassesFromStacktrace(vararg classnames:String)
 
-    // Any method call from any class from the (fully qualified) packages in parameter won't be shown in the stack trace
+    // Any method call from any class from the (fully qualified) packages 
+    // in parameter won't be shown in the stack trace
     LoggerPlugin.excludePackagesFromStacktrace(vararg packages:String)
 
 Ex: 
