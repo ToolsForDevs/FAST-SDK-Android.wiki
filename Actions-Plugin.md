@@ -120,10 +120,10 @@ A few custom actions classes are already included in the Actions Plugin
     constructor(defaultValue: Float?) : this({ defaultValue })  
 }`
 
-`class AngleAction(defaultValue:(() -> Float?)? = null) : FloatAction(defaultValue, 0f, 359.99f, 2)  
-{  
-    constructor(defaultValue: Float?) : this({ defaultValue })  
-}`
+    class AngleAction(defaultValue:(() -> Float?)? = null) : FloatAction(defaultValue, 0f, 359.99f, 2)  
+    {  
+        constructor(defaultValue: Float?) : this({ defaultValue })  
+    }
 
 
 
