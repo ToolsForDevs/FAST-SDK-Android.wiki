@@ -38,10 +38,10 @@ This action allows you to pass a number(float, int or long) to your lambda. The 
     fastActionLong(name: String, callback: (Long?) -> Unit, defaultValue: (() -> Long?)? = null, min: Long = 0L, max: Long = 100L)
     fastActionLong(name: String, callback: (Long?) -> Unit, defaultValue: Long?, min: Long = 0L, max: Long = 100L)
 
-The optional min and max parameters allows you to define boundaries for the values that you can choose from in the UI. 
+The optional min and max parameters allow you to define boundaries for the values that you can choose from in the UI. 
 
 ## String action
-This action allows you to pass a number(float, int or long) to your lambda. The UI will allow you to set a string (via an EditText) value before calling the lambda with the selected value.
+This action allows you to pass a Number (Float, Int or Long) to your lambda. The UI will allow you to set a string (via an EditText) value before calling the lambda with the selected value.
 
     fastActionString(name: String, callback: (String?) -> Unit, defaultValue: (() -> String?)? = null)
     fastActionString(name: String, callback: (String?) -> Unit, defaultValue: String?)
@@ -52,8 +52,9 @@ This action allows you to pass a value to your lambda. The UI will allow you to 
     <T:Any> fastActionSingleChoice(name: String, choices: (() -> ArrayMap<T, String>), callback: (T?) -> Unit, defaultValue: (()->T?)? = null)
     <T:Any> fastActionSingleChoice(name: String, choices: ArrayMap<T, String>, callback: (T?) -> Unit, defaultValue: T? = null)
 
-The choices parameter is an ArrayMap where the key are your values and the values are the labels
+The choices parameter is an ArrayMap where the key are your values and the values are the labels  
 For example:
+
     val map:ArrayMap<Int, String> = ArrayMap()
     map.put(10, "Select value 10")
     map.put(20, "Select value 20")
@@ -74,6 +75,7 @@ This action allows you to make a mix of the previous one, and send several diffe
     <T:Any> fastActionMulti(name: String, actions: (() -> List<MultiAction.ActionItem>?)? = null, callback: (List<Any?>?) -> Unit)
 
 Example  
+
     val actions = arrayListOf<MultiAction.ActionItem>()
     actions.add(MultiAction.ActionItem("Translation X", IntAction()))
     actions.add(MultiAction.ActionItem("Translation Y", FloatAction()))
@@ -100,10 +102,11 @@ You can create your own Action classes by extending _CustomAction_. It can be us
 
     <T:Any> fastAction(custom: CustomAction<T>)
 
-Example
-`class RotateViewAction(view: View) : CustomAction<Float>("Rotate view", AngleAction(), { value -> view.rotation = value!!})`
+Example  
 
-`fastAction(RotateViewAction(myView))`
+    class RotateViewAction(view: View) : CustomAction<Float>("Rotate view", AngleAction(), { value -> view.rotation = value!!})
+
+    fastAction(RotateViewAction(myView))
 
 You can also extend any of the base actions classes
 * Action
@@ -115,11 +118,12 @@ You can also extend any of the base actions classes
 * MultiChoiceAction
 * StringAction
 
-A few custom actions classes are already included in the Actions Plugin
-    class AlphaAction(defaultValue:(() -> Float?)? = null) : FloatAction(defaultValue, 0f, 1f, 2)
-    {
-        constructor(defaultValue: Float?) : this({ defaultValue })
-    }
+A few custom actions classes are already included in the Actions Plugin  
+
+    class AlphaAction(defaultValue:(() -> Float?)? = null) : FloatAction(defaultValue, 0f, 1f, 2)  
+    {  
+        constructor(defaultValue: Float?) : this({ defaultValue })  
+    }  
 
     class AngleAction(defaultValue:(() -> Float?)? = null) : FloatAction(defaultValue, 0f, 359.99f, 2)  
     {  
