@@ -13,7 +13,7 @@ Since this can be tedious and counterproductive, a better option is to use no-op
     
         // full version on debug build
         debugImplementation project(libraries.plugins.actions.actions)
-        // empty shell version on release build
+        // empty shell version on release build that doesn't break your code
         releaseImplementation project(libraries.plugins.actions.noop)
     
         // no code interaction possible with this plugin, so no need for noop
