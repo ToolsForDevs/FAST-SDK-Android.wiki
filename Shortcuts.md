@@ -8,7 +8,7 @@ Please refers to each plugin dedicated wiki page for information about available
 Here's the list for plugins :  
 A : Actions  
 C : CrashPanel (makes a crash and then display crash panel)  
-F : Launch Fast, e.g the plugin selector  
+F : Launch FAST, e.g the plugin selector  
 L : Logger  
 O : Overlay  
 R : Resource Explorer  
