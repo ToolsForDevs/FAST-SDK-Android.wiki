@@ -50,3 +50,20 @@ Click save and you're good to go.
 Note that you have to do this step only once per machine (computer). If you are working on several projects, you don't need to do this step for each project since the same debug.keystore will be used to sign all your debug apps.
 
 Also note that if you were to generate a new debug.keystore file (for any possible reason), you will have to redo this step because the new debug.keystore's hash won't be the same.
+
+# 5 - Add dependencies
+In your app's build.gradle (or your module's build.gradle), add dependencies on FAST's plugins:
+
+    dependencies {
+        ...
+        def version = "0.2.7"
+
+        implementation "com.toolsfordevs.fast-beta:fast:$version"
+
+        implementation "com.toolsfordevs.fast-beta:actions:$version"          // Actions plugin
+        implementation "com.toolsfordevs.fast-beta:crashinfo:$version"        // Crash Info 
+        implementation "com.toolsfordevs.fast-beta:logger:$version"           // Logger plugin
+        implementation "com.toolsfordevs.fast-beta:overlay:$version"          // Overlays plugin
+        implementation "com.toolsfordevs.fast-beta:resourceexplorer:$version" // Resource Explorer plugin
+        implementation "com.toolsfordevs.fast-beta:viewinspector:$version"    // View Inspector plugin
+    }
