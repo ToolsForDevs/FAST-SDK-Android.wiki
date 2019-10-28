@@ -1,9 +1,9 @@
-# Setting up
+## Setting up
 [First steps](https://github.com/ToolsForDevs/FAST-Android/wiki/First-steps)  
 [Initialization and customization](https://github.com/ToolsForDevs/FAST-Android/wiki/Initialization-and-customization)  
 [Launching FAST](https://github.com/ToolsForDevs/FAST-Android/wiki/Launching-FAST)
 
-# Plugins
+## Plugins
 
 [Actions Plugin](https://github.com/ToolsForDevs/FAST-Android/wiki/Actions-Plugin)  
 [Crash Info Plugin](https://github.com/ToolsForDevs/FAST-Android/wiki/Crash-Info-Plugin)  
@@ -14,7 +14,7 @@
 
 [No-op versions (for release builds)](https://github.com/ToolsForDevs/FAST-Android/wiki/No-op-versions)
 
-# Other
+## Other
 [Keyboard shortcuts](https://github.com/ToolsForDevs/FAST-Android/wiki/Shortcuts)  
 [Troubleshooting](https://github.com/ToolsForDevs/FAST-Android/wiki/Troubleshooting)  
 [Use FAST with proguard enabled](https://github.com/ToolsForDevs/FAST-Android/wiki/Use-FAST%C2%A0with-proguard-enabled)
