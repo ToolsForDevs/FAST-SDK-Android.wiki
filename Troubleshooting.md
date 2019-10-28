@@ -15,4 +15,4 @@ But fear not, we have a solution for you. We would have preferred a transparent 
 So, you only have to call `Fast.setPackageName("com.your.packagename")` with the correct package name.
 
 ## The back button doesn't close the current FAST tool but simply close the app (or the current activity)
-Yikes! Probably because some code of the AndroidX support library is doing weird stuff. Please send us details about which libraries, widgets, and initialization you're doing and we'll try to fix this asap. You can send us details on our public Github repository by filing an issue (please make sure an existing one doesn't already exist in the first place).
+Yikes! Probably because some code of the AndroidX support library is doing weird stuff. Please send us details about which libraries, widgets, and initialization you're doing and we'll try to fix this asap. You can send us details on this Github repository by filing an issue (please make sure an existing one doesn't already exist in the first place).
