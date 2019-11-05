@@ -14,7 +14,7 @@ If you don't have complex properties, you won't have to do much work. Otherwise,
 
 First, you need to add a dependency to your gradle config file:
 
-    implementation "com.toolsfordevs.fast:view-inspector-ext:1.0.0"
+    implementation "com.toolsfordevs.fast:view-inspector-ext:$version"
 
 Notice the "ext" part. Every plugin offering any extension provide an "ext" library that provides all the necessary class to add new features.
 
