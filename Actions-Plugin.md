@@ -7,7 +7,7 @@ Well, there are so many useful scenarios that we can't list them all.
 We think that a demonstration is probably the best way to understand the power of this plugin, so please watch the video in the section below.
 
 # UI features
-Please watch this video
+Please watch [this video](https://www.youtube.com/watch?v=F962GEgVUOY)
 
 # The ActionScope object
 In order to add actions, you must first decide of the scope of your action(s). There are 3 ways to get an ActionScope object:
