@@ -2,7 +2,7 @@
 The View Inspector plugin allows you to see and edit any property from any view in your layout, directly in live from your app.
 
 # UI features
-Please watch this video
+Please watch [this video](https://www.youtube.com/watch?v=urumZQpa83I)
 
 # Shortcuts
 None (yet)
