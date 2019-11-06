@@ -9,12 +9,13 @@ In your root build.gradle file, add a dependency on the FAST gradle plugin :
         repositories {
             google()
             jcenter()
+            maven { url "https://plugins.gradle.org/m2/" } // <= THE IMPORTANT LINE
         }
 
         dependencies {
             classpath 'com.android.tools.build:gradle:3.5.1'
             classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
-            classpath 'com.toolsfordevs:fast:1.0' // <= THE IMPORTANT LINE
+            classpath 'gradle.plugin.com.toolsfordevs:fast:0.9.1' // <= THE IMPORTANT LINE
         }
     }
 
@@ -22,12 +23,12 @@ In your root build.gradle file, add a dependency on the FAST gradle plugin :
 
 In your app's build.gradle file, apply FAST's gradle plugin:
 
-`apply plugin: 'com.toolsfordevs.fast'`
+`apply plugin: 'com.toolsfordevs.fast.gradle'`
 
 Make sure to add it after Android's plugin, like this:
 
     apply plugin: 'com.android.application'
-    apply plugin: 'com.toolsfordevs.fast'
+    apply plugin: 'com.toolsfordevs.fast.gradle'
 
 You can put other plugins between Android's plugin and FAST's plugin, but just make sure to add FAST's plugin **after** Android's.
 
@@ -56,7 +57,7 @@ In your app's build.gradle (or your module's build.gradle), add dependencies on 
 
     dependencies {
         ...
-        def version = "0.9.2"
+        def version = "0.8.2"
 
         implementation "com.toolsfordevs.fast-beta:fast:$version"
 
