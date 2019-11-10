@@ -55,6 +55,11 @@ Also note that if you were to generate a new debug.keystore file (for any possib
 # 5 - Add dependencies
 In your app's build.gradle (or your module's build.gradle), add dependencies on FAST's plugins:
 
+    repositories {
+        ...
+        maven { url "https://jitpack.io" }
+    }
+
     dependencies {
         ...
         def version = "0.8.2"
