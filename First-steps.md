@@ -15,7 +15,7 @@ In your root build.gradle file, add a dependency on the FAST gradle plugin :
         dependencies {
             classpath 'com.android.tools.build:gradle:3.5.1'
             classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
-            classpath 'gradle.plugin.com.toolsfordevs:fast:0.9.1' // <= THE IMPORTANT LINE
+            classpath 'gradle.plugin.com.toolsfordevs:fast:0.9.2' // <= THE IMPORTANT LINE
         }
     }
 
@@ -35,7 +35,7 @@ You can put other plugins between Android's plugin and FAST's plugin, but just m
 # 3 - Setup API key
 In your app's build.gradle, add your API key like below. You can find your API key in the email you received after you subscribed. If you can't find it (even after checking your spam folder), you can retrieve it via the companion app here : [Play Store](https://play.google.com/store/apps/details?id=com.toolsfordevs.companion)
 
-    fast {
+    fastsdk {
         apiKey = 'YOUR-API-KEY-GOES-HERE'
     }
 
@@ -62,7 +62,7 @@ In your app's build.gradle (or your module's build.gradle), add dependencies on 
 
     dependencies {
         ...
-        def version = "0.8.3"
+        def version = "0.8.7"
 
         implementation "com.toolsfordevs.fast-beta:fast:$version"
 
