@@ -10,8 +10,10 @@ A : Actions
 C : CrashPanel (makes a crash and then display crash panel)  
 F : Launch FAST, e.g the plugin selector  
 L : Logger  
+N : Network Inspector  
 O : Overlay  
 R : Resource Explorer  
+s : SharedPreferences Editor  
 V : View Inspector  
 
 
