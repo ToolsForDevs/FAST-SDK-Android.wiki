@@ -13,7 +13,7 @@ L : Logger
 N : Network Inspector  
 O : Overlay  
 R : Resource Explorer  
-s : SharedPreferences Editor  
+S : SharedPreferences Editor  
 V : View Inspector  
 
 
