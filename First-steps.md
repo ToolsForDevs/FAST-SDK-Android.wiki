@@ -72,6 +72,6 @@ In your app's build.gradle (or your module's build.gradle), add dependencies on 
         implementation "com.toolsfordevs.fast-beta:networkexplorer:$version"  // Network Inspector plugin
         implementation "com.toolsfordevs.fast-beta:overlay:$version"          // Overlays plugin
         implementation "com.toolsfordevs.fast-beta:resourceexplorer:$version" // Resource Explorer plugin
-        implementation "com.toolsfordevs.fast-beta:sharedprefs:$version"// Shared Preferences Editor plugin
+        implementation "com.toolsfordevs.fast-beta:sharedprefs:$version"      // Shared Preferences Editor plugin
         implementation "com.toolsfordevs.fast-beta:viewinspector:$version"    // View Inspector plugin
     }
