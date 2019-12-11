@@ -62,7 +62,7 @@ In your app's build.gradle (or your module's build.gradle), add dependencies on 
 
     dependencies {
         ...
-        def version = "0.8.7"
+        def version = "0.8.8"
 
         implementation "com.toolsfordevs.fast-beta:fast:$version"
 
