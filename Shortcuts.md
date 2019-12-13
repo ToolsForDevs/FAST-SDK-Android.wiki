@@ -6,14 +6,15 @@ If you're using an emulator or a screen mirroring app (like [Vysor](https://www.
 Please refers to each plugin dedicated wiki page for information about available shortcuts.
 
 Here's the list for plugins :  
-A : Actions  
-C : CrashPanel (makes a crash and then display crash panel)  
-F : Launch FAST, e.g the plugin selector  
-L : Logger  
-N : Network Inspector  
-O : Overlay  
-R : Resource Explorer  
-S : SharedPreferences Editor  
-V : View Inspector  
+**A** : Actions  
+**C** : CrashPanel (makes a crash and then display crash panel)  
+**F** : Launch FAST, e.g the plugin selector  
+**G** : File Explorer
+**L** : Logger  
+**N** : Network Inspector  
+**O** : Overlay  
+**R** : Resource Explorer  
+**S** : SharedPreferences Editor  
+**V** : View Inspector  
 
 
