@@ -62,12 +62,13 @@ In your app's build.gradle (or your module's build.gradle), add dependencies on 
 
     dependencies {
         ...
-        def version = "0.8.8"
+        def version = "0.8.9"
 
         implementation "com.toolsfordevs.fast-beta:fast:$version"
 
         implementation "com.toolsfordevs.fast-beta:actions:$version"          // Actions plugin
         implementation "com.toolsfordevs.fast-beta:crashinfo:$version"        // Crash Info 
+        implementation "com.toolsfordevs.fast-beta:fileexplorer:$version"     // File Explorer plugin
         implementation "com.toolsfordevs.fast-beta:logger:$version"           // Logger plugin
         implementation "com.toolsfordevs.fast-beta:networkexplorer:$version"  // Network Inspector plugin
         implementation "com.toolsfordevs.fast-beta:overlay:$version"          // Overlays plugin
