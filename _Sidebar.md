@@ -7,6 +7,7 @@
 
 [Actions Plugin](https://github.com/ToolsForDevs/FAST-Android/wiki/Actions-Plugin)  
 [Crash Info Plugin](https://github.com/ToolsForDevs/FAST-Android/wiki/Crash-Info-Plugin)  
+[File Explorer Plugin](https://github.com/ToolsForDevs/FAST-Android/wiki/File-Explorer-plugin)  
 [Logger Plugin](https://github.com/ToolsForDevs/FAST-Android/wiki/Logger-plugin)  
 [Network Inspector Plugin](https://github.com/ToolsForDevs/FAST-Android/wiki/Network-Inspector-plugin)    
 [Overlay Plugin](https://github.com/ToolsForDevs/FAST-Android/wiki/Overlay-Plugin)  
