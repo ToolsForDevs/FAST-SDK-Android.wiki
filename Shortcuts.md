@@ -14,13 +14,12 @@ Here's the list for plugins:
 **N** : Network Inspector  
 **O** : Overlay  
 **Q** : Restart Options  
-
-Navigation:
-**Backspace** : Close current panel
-**Space" : Close all panels
 **R** : Resource Explorer  
 **S** : SharedPreferences Editor  
 **V** : View Inspector  
 **Q** : Window Flags
 
+Navigation:  
+**Backspace** : Close current panel  
+**Space" : Close all panels  
 
