@@ -21,5 +21,5 @@ Here's the list for plugins:
 
 Navigation:  
 **Backspace** : Close current panel  
-**Space" : Close all panels  
+**Space** : Close all panels  
 
