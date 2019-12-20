@@ -17,7 +17,7 @@ Here's the list for plugins:
 **R** : Resource Explorer  
 **S** : SharedPreferences Editor  
 **V** : View Inspector  
-**Q** : Window Flags
+**W** : Window Flags
 
 Navigation:  
 **Backspace** : Close current panel  
