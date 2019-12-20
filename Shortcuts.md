@@ -13,8 +13,10 @@ Here's the list for plugins :
 **L** : Logger  
 **N** : Network Inspector  
 **O** : Overlay  
+**Q** : Restart Options  
 **R** : Resource Explorer  
 **S** : SharedPreferences Editor  
 **V** : View Inspector  
+**Q** : Window Flags
 
 
