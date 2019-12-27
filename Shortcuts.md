@@ -11,6 +11,7 @@ Here's the list for plugins:
 **F** : Launch FAST, e.g the plugin selector  
 **G** : File Explorer  
 **L** : Logger  
+**M** : Manifest Explorer  
 **N** : Network Inspector  
 **O** : Overlay  
 **Q** : Restart Options  
