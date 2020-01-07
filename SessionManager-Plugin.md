@@ -1,3 +1,11 @@
+## Presentation
+The SessionManager allows you to quickly the state of your "global" or "session" variables. Think of it as an easy way to play god and check that everything’s good under the hood.
+
+You can add whatever variable you want. For example, you can add variables about your current user, about the server’s configuration, the database state, etc...
+
+# UI
+![The Session Manager in action](/assets/images/session_manager.jpg)
+
 # Registering builder objects
 In order to add actions, you must first register a builder object implementing the interface `SessionManagerPlugin.Builder`.
 
@@ -9,7 +17,7 @@ Let’s pretend we have a class `SimpleManager`. If we want `SimpleManager` to b
             SessionManagerPlugin.addBuilder(this)
         }
 
-        @override fun buildFastSession(actions: FastSession) {
+        @override fun buildFastSession(session: FastSession) {
             // build your actions here
         }
     }
@@ -35,7 +43,7 @@ For example, for an activity, we would have:
             SessionManagerPlugin.removeBuilder(this)
         }
 
-        @override fun buildFastSession(actions: FastSession) {
+        @override fun buildFastSession(session: FastSession) {
             // build your actions here
         }
     }
@@ -47,7 +55,7 @@ Another way to register a builder is to create an anonymous object, as follows
     class SimpleActivity : AppCompatActivity {
 
         private val builder = object : SessionManagerPlugin:Builder {
-            @override fun buildFastSession(actions: FastSession) {
+            @override fun buildFastSession(session: FastSession) {
                 // build your actions here
             }
         }
@@ -66,3 +74,29 @@ Another way to register a builder is to create an anonymous object, as follows
     }
 
 Once your `buildFastSession()` method is called, you can use the `actions` parameter of type FastSession to create your actions. In the following examples below, the `actions` object will be the parameter of the `buildFastSession()` method.
+
+# Adding variables
+The FastSession object contains only one method, `fun add(category: String, name: String, value: String)`, that you will use to add your variables.
+
+The method’s parameters are pretty straightforward.
+
+The `category` parameter will define in which tab your variable will be displayed. Please use unique strings, they will serve as each tab’s label.
+
+For example, if you want a tab named "Server", you should do something like this:
+
+    @override fun buildFastSession(session: FastSession) 
+          session.add("Server", "url", url) // url is a string variable containing the actual url value
+          session.add("Server", "api token", apiToken) // apiToken is a string variable containing the actual api token value
+    }
+
+You should have understood now that the `name` parameter is the label of the value, and the `value` parameter is the actual value.
+
+If you want two tabs, "Server" and "User", you can do something like this:
+
+    @override fun buildFastSession(session: FastSession) 
+          session.add("Server", "url", url) // url is a string variable containing the actual url value
+          session.add("Server", "api token", apiToken) // apiToken is a string variable containing the actual api token value
+
+          session.add("User", "name", name) // name is a string variable containing the actual user name value
+          session.add("User", "id", id) // id is a string variable containing the actual user id value
+    }
