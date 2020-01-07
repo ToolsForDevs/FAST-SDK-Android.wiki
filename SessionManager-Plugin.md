@@ -4,7 +4,7 @@ The SessionManager allows you to quickly the state of your "global" or "session"
 You can add whatever variable you want. For example, you can add variables about your current user, about the server’s configuration, the database state, etc...
 
 # UI
-![The Session Manager in action](/assets/images/session_manager.jpg)
+[View Screenshot](../blob/master/assets/images/session_manager.jpg)
 
 # Registering builder objects
 In order to add actions, you must first register a builder object implementing the interface `SessionManagerPlugin.Builder`.
