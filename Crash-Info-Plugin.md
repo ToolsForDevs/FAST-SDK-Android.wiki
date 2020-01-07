@@ -8,7 +8,7 @@ The Crash Info plugin allows you to directly see the stack trace when your appli
 
 
 # UI features
-Please watch this video
+[View screenshot](../blob/master/assets/images/crash_info.png)
 
 # Shortcuts
 None (yet)
