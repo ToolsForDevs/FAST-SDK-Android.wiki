@@ -18,7 +18,7 @@ Upcoming:
 * Use Formatters to format string values for easier reading (example display human-readable formatted JSON data)
 
 ## UI features  
-Please watch this video (TBD)
+[View screenshot](../blob/master/assets/images/shared_preferences.jpg)  
 
 ## Shortcuts
 None (yet)
