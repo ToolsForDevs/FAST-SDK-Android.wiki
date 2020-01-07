@@ -3,7 +3,10 @@
 The Network Inspector plugin allows you to inspect your network requests.
 
 ## UI features
-Please watch this video (TBD)
+[View screenshot](../blob/master/assets/images/network_inspector.jpg)  
+[View screenshot](../blob/master/assets/images/network_inspector_request.jpg)  
+[View screenshot](../blob/master/assets/images/network_inspector_response.jpg)  
+[View screenshot](../blob/master/assets/images/network_inspector_response2.jpg)  
 
 ## Shortcuts
 None (yet)
