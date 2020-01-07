@@ -12,13 +12,16 @@ Since this can be tedious and counterproductive, a better option is to use no-op
         debugImplementation project(libraries.fast)
     
         // full version on debug build
-        debugImplementation project(libraries.plugins.actions.actions)
+        debugImplementation project("com.toolsfordevs.fast-beta:actions-no-op:$version")
         // empty shell version on release build that doesn't break your code
-        releaseImplementation project(libraries.plugins.actions.noop)
+        releaseImplementation project("com.toolsfordevs.fast-beta:actions-no-op:$version")
     
         // no code interaction possible with this plugin, so no need for noop
         debugImplementation project(libraries.plugins.crashinfo.crashinfo)
     
-        debugImplementation project(libraries.plugins.logger.logger)
-        releaseImplementation project(libraries.plugins.logger.noop)
+        debugImplementation project("com.toolsfordevs.fast-beta:logger:$version")
+        releaseImplementation project("com.toolsfordevs.fast-beta:logger-no-op:$version")
+
+        debugImplementation project("com.toolsfordevs.fast-beta:sessionmanager:$version")
+        releaseImplementation project("com.toolsfordevs.fast-beta:sessionmanager-no-op:$version")
     }
