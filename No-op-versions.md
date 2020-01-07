@@ -9,7 +9,7 @@ Since this can be tedious and counterproductive, a better option is to use no-op
     dependencies {
         ...
     
-        debugImplementation project(libraries.fast)
+        debugImplementation project("com.toolsfordevs.fast-beta:fast:$version")
     
         // full version on debug build
         debugImplementation project("com.toolsfordevs.fast-beta:actions-no-op:$version")
