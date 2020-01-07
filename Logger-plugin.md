@@ -7,7 +7,7 @@ It allows you to see in-app only the logs sent to the Logger plugin, meaning tha
 The Logger plugin isn't retrieving the logs you're sending to the Logcat via the usual `Log.d()`, `Log.i()`, … methods. It's a completely separate process.
 
 ## UI features
-Please watch this video (Video explicative) 
+[View screenshot](../blob/master/assets/images/logger.jpg)
 
 # Sending logs to the Logger plugin
 ## Basic log message
