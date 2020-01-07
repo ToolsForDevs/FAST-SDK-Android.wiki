@@ -13,8 +13,7 @@ There are currently 7 options:
 - Clear data & restart app
 
 ## UI
-
-![The Restart Options plugin](../blob/master/assets/images/restart_options.png)
+[View screenshot](../blob/master/assets/images/restart_options.png)
 
 ## Hotkeys
 By combining keyboard shortcuts, you can quickly restart your app or activity. For example, you can type on `Q` to open the Restart Options, then type the key associated to the option you need below to restart (or kill) your app in less than 2 seconds.
