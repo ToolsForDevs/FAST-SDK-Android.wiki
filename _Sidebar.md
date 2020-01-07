@@ -15,7 +15,8 @@
 [Restart Options Plugin](https://github.com/ToolsForDevs/FAST-SDK-Android/wiki/Restart-Options-Plugin)  
 [Session Manager Plugin](https://github.com/ToolsForDevs/FAST-SDK-Android/wiki/SessionManager-Plugin)  
 [Shared Preferences Plugin](https://github.com/ToolsForDevs/FAST-SDK-Android/wiki/SharedPreferences-plugin)  
-[View Inspector Plugin](https://github.com/ToolsForDevs/FAST-SDK-Android/wiki/View-Inspector-Plugin)
+[View Inspector Plugin](https://github.com/ToolsForDevs/FAST-SDK-Android/wiki/View-Inspector-Plugin)  
+[Window Flags Plugin](https://github.com/ToolsForDevs/FAST-SDK-Android/wiki/Window-Flags-Plugin)  
 
 [No-op versions (for release builds)](https://github.com/ToolsForDevs/FAST-Android/wiki/No-op-versions)
 
