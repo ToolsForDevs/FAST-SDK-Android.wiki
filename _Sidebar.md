@@ -13,7 +13,7 @@
 [Overlay Plugin](https://github.com/ToolsForDevs/FAST-SDK-Android/wiki/Overlay-Plugin)  
 [Resource Explorer Plugin](https://github.com/ToolsForDevs/FAST-SDK-Android/wiki/Resource-Explorer-Plugin)  
 [Restart Options Plugin](https://github.com/ToolsForDevs/FAST-SDK-Android/wiki/Restart-Options-Plugin)  
-[Session Manager Plugin](https://github.com/ToolsForDevs/FAST-SDK-Android/wiki/SessionManager-Plugin) 
+[Session Manager Plugin](https://github.com/ToolsForDevs/FAST-SDK-Android/wiki/SessionManager-Plugin)  
 [Shared Preferences Plugin](https://github.com/ToolsForDevs/FAST-SDK-Android/wiki/SharedPreferences-plugin)  
 [View Inspector Plugin](https://github.com/ToolsForDevs/FAST-SDK-Android/wiki/View-Inspector-Plugin)
 
