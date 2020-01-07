@@ -62,7 +62,7 @@ In your app's build.gradle (or your module's build.gradle), add dependencies on 
 
     dependencies {
         ...
-        def version = "0.9.2"
+        def version = "0.9.4"
 
         implementation "com.toolsfordevs.fast-beta:fast:$version"
 
@@ -75,7 +75,8 @@ In your app's build.gradle (or your module's build.gradle), add dependencies on 
         implementation "com.toolsfordevs.fast-beta:overlay:$version"          // Overlays plugin
         implementation "com.toolsfordevs.fast-beta:resourceexplorer:$version" // Resource Explorer plugin
         implementation "com.toolsfordevs.fast-beta:restart:$version"          // Restart Options plugin  
-        implementation "com.toolsfordevs.fast-beta:sharedprefs:$version"      // Shared Preferences Editor plugin
+        implementation "com.toolsfordevs.fast-beta:sharedprefs:$version"      // Shared Preferences Editor plugin  
+        implementation "com.toolsfordevs.fast-beta:sessionmanager:$version"   // Session Manager plugin
         implementation "com.toolsfordevs.fast-beta:viewinspector:$version"    // View Inspector plugin  
         implementation "com.toolsfordevs.fast-beta:windowflags:$version"      // Window Flags plugin
     }
