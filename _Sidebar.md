@@ -5,15 +5,17 @@
 
 ## Plugins
 
-[Actions Plugin](https://github.com/ToolsForDevs/FAST-Android/wiki/Actions-Plugin)  
-[Crash Info Plugin](https://github.com/ToolsForDevs/FAST-Android/wiki/Crash-Info-Plugin)  
-[File Explorer Plugin](https://github.com/ToolsForDevs/FAST-Android/wiki/File-Explorer-plugin)  
-[Logger Plugin](https://github.com/ToolsForDevs/FAST-Android/wiki/Logger-plugin)  
-[Network Inspector Plugin](https://github.com/ToolsForDevs/FAST-Android/wiki/Network-Inspector-plugin)    
-[Overlay Plugin](https://github.com/ToolsForDevs/FAST-Android/wiki/Overlay-Plugin)  
-[Resource Explorer Plugin](https://github.com/ToolsForDevs/FAST-Android/wiki/Resource-Explorer-Plugin)  
-[SharedPreferences Plugin](https://github.com/ToolsForDevs/FAST-Android/wiki/SharedPreferences-plugin)  
-[View Inspector Plugin](https://github.com/ToolsForDevs/FAST-Android/wiki/View-Inspector-Plugin)
+[Actions Plugin](https://github.com/ToolsForDevs/FAST-SDK-Android/wiki/Actions-Plugin)  
+[Crash Info Plugin](https://github.com/ToolsForDevs/FAST-SDK-Android/wiki/Crash-Info-Plugin)  
+[File Explorer Plugin](https://github.com/ToolsForDevs/FAST-SDK-Android/wiki/File-Explorer-plugin)  
+[Logger Plugin](https://github.com/ToolsForDevs/FAST-SDK-Android/wiki/Logger-plugin)  
+[Network Inspector Plugin](https://github.com/ToolsForDevs/FAST-SDK-Android/wiki/Network-Inspector-plugin)    
+[Overlay Plugin](https://github.com/ToolsForDevs/FAST-SDK-Android/wiki/Overlay-Plugin)  
+[Resource Explorer Plugin](https://github.com/ToolsForDevs/FAST-SDK-Android/wiki/Resource-Explorer-Plugin)  
+[Restart Options Plugin](https://github.com/ToolsForDevs/FAST-SDK-Android/wiki/Restart-Options-Plugin)  
+[Session Manager Plugin](https://github.com/ToolsForDevs/FAST-SDK-Android/wiki/SessionManager-Plugin) 
+[Shared Preferences Plugin](https://github.com/ToolsForDevs/FAST-SDK-Android/wiki/SharedPreferences-plugin)  
+[View Inspector Plugin](https://github.com/ToolsForDevs/FAST-SDK-Android/wiki/View-Inspector-Plugin)
 
 [No-op versions (for release builds)](https://github.com/ToolsForDevs/FAST-Android/wiki/No-op-versions)
 
