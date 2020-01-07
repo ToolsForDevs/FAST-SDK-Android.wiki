@@ -6,7 +6,7 @@ The Resource Explorer plugin allows you to browse your app's resources and check
 * Dimens
 
 # UI features
-Please watch this video
+[View screenshot](../blob/master/assets/images/resource_explorer.jpg)  
 
 # Shortcuts
 None (yet).
