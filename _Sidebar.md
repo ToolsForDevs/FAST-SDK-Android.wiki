@@ -20,6 +20,9 @@
 
 [No-op versions (for release builds)](https://github.com/ToolsForDevs/FAST-Android/wiki/No-op-versions)
 
+## Shared features
+[Formatters](https://github.com/ToolsForDevs/FAST-SDK-Android/wiki/Formatters)  
+
 ## Other
 [Keyboard shortcuts](https://github.com/ToolsForDevs/FAST-Android/wiki/Shortcuts)  
 [Troubleshooting](https://github.com/ToolsForDevs/FAST-Android/wiki/Troubleshooting)  
