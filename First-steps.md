@@ -15,7 +15,7 @@ In your root build.gradle file, add a dependency on the FAST gradle plugin :
         dependencies {
             classpath 'com.android.tools.build:gradle:3.5.1'
             classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
-            classpath 'gradle.plugin.com.toolsfordevs:fast:0.9.2' // <= THE IMPORTANT LINE
+            classpath 'gradle.plugin.com.toolsfordevs:fast:0.9.4' // <= THE IMPORTANT LINE
         }
     }
 
