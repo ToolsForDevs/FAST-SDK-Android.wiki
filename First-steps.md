@@ -52,7 +52,7 @@ In your app's build.gradle (or your module's build.gradle), add dependencies on 
         implementation "com.github.ToolsForDevs.FAST-SDK:logger:$version"           // Logger plugin
         implementation "com.github.ToolsForDevs.FAST-SDK:manifestexplorer:$version" // Manifest Explorer plugin
         implementation "com.github.ToolsForDevs.FAST-SDK:networkexplorer:$version"  // Network Inspector plugin
-        implementation "com.github.ToolsForDevs.FAST-SDK:$version"          // Overlays plugin
+        implementation "com.github.ToolsForDevs.FAST-SDK:$version"                  // Overlays plugin
         implementation "com.github.ToolsForDevs.FAST-SDK:resourceexplorer:$version" // Resource Explorer plugin
         implementation "com.github.ToolsForDevs.FAST-SDK:restart:$version"          // Restart Options plugin  
         implementation "com.github.ToolsForDevs.FAST-SDK:sharedprefs:$version"      // Shared Preferences Editor plugin  
