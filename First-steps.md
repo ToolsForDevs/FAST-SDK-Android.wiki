@@ -42,12 +42,13 @@ In your app's build.gradle (or your module's build.gradle), add dependencies on 
 
     dependencies {
         ...
-        def version = "0.9.7"
+        def version = "0.9.8"
 
         implementation "com.toolsfordevs.fast-beta:fast:$version"
 
         implementation "com.github.ToolsForDevs.FAST-SDK:actions:$version"          // Actions plugin
         implementation "com.github.ToolsForDevs.FAST-SDK:crashinfo:$version"        // Crash Info 
+        implementation "com.github.ToolsForDevs.FAST-SDK:environmentswitch:$version"// Environment Switch plugin  
         implementation "com.github.ToolsForDevs.FAST-SDK:fileexplorer:$version"     // File Explorer plugin
         implementation "com.github.ToolsForDevs.FAST-SDK:logger:$version"           // Logger plugin
         implementation "com.github.ToolsForDevs.FAST-SDK:manifestexplorer:$version" // Manifest Explorer plugin
