@@ -62,21 +62,21 @@ In your app's build.gradle (or your module's build.gradle), add dependencies on 
 
     dependencies {
         ...
-        def version = "0.9.5"
+        def version = "0.9.7"
 
         implementation "com.toolsfordevs.fast-beta:fast:$version"
 
-        implementation "com.toolsfordevs.fast-beta:actions:$version"          // Actions plugin
-        implementation "com.toolsfordevs.fast-beta:crashinfo:$version"        // Crash Info 
-        implementation "com.toolsfordevs.fast-beta:fileexplorer:$version"     // File Explorer plugin
-        implementation "com.toolsfordevs.fast-beta:logger:$version"           // Logger plugin
-        implementation "com.toolsfordevs.fast-beta:manifestexplorer:$version" // Manifest Explorer plugin
-        implementation "com.toolsfordevs.fast-beta:networkexplorer:$version"  // Network Inspector plugin
-        implementation "com.toolsfordevs.fast-beta:overlay:$version"          // Overlays plugin
-        implementation "com.toolsfordevs.fast-beta:resourceexplorer:$version" // Resource Explorer plugin
-        implementation "com.toolsfordevs.fast-beta:restart:$version"          // Restart Options plugin  
-        implementation "com.toolsfordevs.fast-beta:sharedprefs:$version"      // Shared Preferences Editor plugin  
-        implementation "com.toolsfordevs.fast-beta:sessionmanager:$version"   // Session Manager plugin
-        implementation "com.toolsfordevs.fast-beta:viewinspector:$version"    // View Inspector plugin  
-        implementation "com.toolsfordevs.fast-beta:windowflags:$version"      // Window Flags plugin
+        implementation "com.github.ToolsForDevs.FAST-SDK:actions:$version"          // Actions plugin
+        implementation "com.github.ToolsForDevs.FAST-SDK:crashinfo:$version"        // Crash Info 
+        implementation "com.github.ToolsForDevs.FAST-SDK:fileexplorer:$version"     // File Explorer plugin
+        implementation "com.github.ToolsForDevs.FAST-SDK:logger:$version"           // Logger plugin
+        implementation "com.github.ToolsForDevs.FAST-SDK:manifestexplorer:$version" // Manifest Explorer plugin
+        implementation "com.github.ToolsForDevs.FAST-SDK:networkexplorer:$version"  // Network Inspector plugin
+        implementation "com.github.ToolsForDevs.FAST-SDK:$version"          // Overlays plugin
+        implementation "com.github.ToolsForDevs.FAST-SDK:resourceexplorer:$version" // Resource Explorer plugin
+        implementation "com.github.ToolsForDevs.FAST-SDK:restart:$version"          // Restart Options plugin  
+        implementation "com.github.ToolsForDevs.FAST-SDK:sharedprefs:$version"      // Shared Preferences Editor plugin  
+        implementation "com.github.ToolsForDevs.FAST-SDK:sessionmanager:$version"   // Session Manager plugin
+        implementation "com.github.ToolsForDevs.FAST-SDK:viewinspector:$version"    // View Inspector plugin  
+        implementation "com.github.ToolsForDevs.FAST-SDK:windowflags:$version"      // Window Flags plugin
     }
